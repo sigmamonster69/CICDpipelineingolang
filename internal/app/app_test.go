@@ -15,7 +15,7 @@ func TestAdd(t *testing.T) {
 	if got := Add(2, 3); got != 5 {
 		t.Fatalf("Add(2, 3) = %d, want 5", got)
 	}
-	
+
 	if got := Add(-5, -3); got != -8 {
 		t.Fatalf("Add(-5, -3) = %d, want -8", got)
 	}
@@ -31,7 +31,7 @@ func TestMultiply(t *testing.T) {
 		{-3, 7, -21},
 		{1, 999, 999},
 	}
-	
+
 	for _, tt := range tests {
 		if got := Multiply(tt.a, tt.b); got != tt.expected {
 			t.Fatalf("Multiply(%d, %d) = %d, want %d", tt.a, tt.b, got, tt.expected)
@@ -50,7 +50,7 @@ func TestSquare(t *testing.T) {
 		{1, 1},
 		{10, 100},
 	}
-	
+
 	for _, tt := range tests {
 		if got := Square(tt.input); got != tt.expected {
 			t.Fatalf("Square(%d) = %d, want %d", tt.input, got, tt.expected)
@@ -68,7 +68,7 @@ func TestSubtract(t *testing.T) {
 		{0, 0, 0},
 		{-5, -3, -2},
 	}
-	
+
 	for _, tt := range tests {
 		if got := Subtract(tt.a, tt.b); got != tt.expected {
 			t.Fatalf("Subtract(%d, %d) = %d, want %d", tt.a, tt.b, got, tt.expected)
@@ -105,7 +105,7 @@ func TestBuildReport(t *testing.T) {
 	if got != want {
 		t.Fatalf("BuildReport(\"sam\", 2, 3) = %q, want %q", got, want)
 	}
-	
+
 	got2 := BuildReport("alice", 10, 5)
 	want2 := "hello alice | sum=15 | product=50 | square=100 | difference=5 | even=true"
 	if got2 != want2 {

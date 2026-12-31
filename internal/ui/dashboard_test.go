@@ -14,16 +14,16 @@ func TestRenderDashboard(t *testing.T) {
 	if err != nil {
 		t.Fatalf("RenderDashboard() error = %v", err)
 	}
-	
+
 	if html == "" {
 		t.Fatal("RenderDashboard() returned empty html")
 	}
-	
+
 	want := "<title>Demo</title>"
 	if !strings.Contains(html, want) {
 		t.Fatalf("RenderDashboard() missing %q", want)
 	}
-	
+
 	if !strings.Contains(html, "OK") {
 		t.Fatal("RenderDashboard() missing status message")
 	}
@@ -32,7 +32,7 @@ func TestRenderDashboard(t *testing.T) {
 func TestUpdateTaskStatus(t *testing.T) {
 	tasks := DefaultTasks()
 	taskName := "Read the task board in the website"
-	
+
 	tasks = UpdateTaskStatus(tasks, taskName, true)
 
 	var found bool
@@ -48,11 +48,11 @@ func TestUpdateTaskStatus(t *testing.T) {
 			break
 		}
 	}
-	
+
 	if !found {
 		t.Fatalf("task %q not found in default tasks", taskName)
 	}
-	
+
 	tasks = UpdateTaskStatus(tasks, taskName, false)
 	for _, task := range tasks {
 		if task.Name == taskName {
