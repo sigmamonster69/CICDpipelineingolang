@@ -6,7 +6,8 @@ A small Go-based CI/CD learning scaffold.
 
 - `cmd/cicd-demo/main.go` - a tiny Go app to build in CI
 - `cmd/cicd-dashboard/main.go` - a tiny browser dashboard for the same project
-- `practice.go` - extra small Go practice helpers
+- `practice.go and ot make sure to update stuff
+` - extra small Go practice helpers
 - `internal/app/app.go` - the basic app logic and helper functions
 - `internal/app/app_test.go` - unit tests for the helper functions
 - `internal/ui/dashboard.go` - HTML rendering for the dashboard
