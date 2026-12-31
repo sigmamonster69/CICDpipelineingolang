@@ -1,8 +1,14 @@
-```
 # Compiled and build artifacts
 *.o
 *.obj
 *.out
+
+# Go binaries built by the Makefile / local builds
+/cicd-demo
+/cicd-dashboard
+/cicd-notes
+/cicd-summary
+/bin/
 
 # Dependencies
 vendor/
@@ -28,4 +34,6 @@ htmlcov/
 # Go specific
 *.test
 *.prof
-```
+
+# Local dashboard state
+.task-state.json

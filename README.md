@@ -2,12 +2,11 @@
 
 A small Go-based CI/CD learning scaffold.
 
-## What is in this repo really cool shit and alsocool stuff
+## What is in this repo
 
 - `cmd/cicd-demo/main.go` - a tiny Go app to build in CI
 - `cmd/cicd-dashboard/main.go` - a tiny browser dashboard for the same project
-- `practice.go and ot make sure to update stuff
-` - extra small Go practice helpers
+- `practice.go` - extra small Go practice helpers (with `practice_test.go`)
 - `internal/app/app.go` - the basic app logic and helper functions
 - `internal/app/app_test.go` - unit tests for the helper functions
 - `internal/ui/dashboard.go` - HTML rendering for the dashboard
@@ -20,7 +19,7 @@ A small Go-based CI/CD learning scaffold.
 
 ## What this teaches
 
-- Hows CI runs on every push and pull request
+- How CI runs on every push and pull request
 - How a Go build fits into automation
 - How tests make the pipeline more useful than a compile-only check
 - How simple Go functions and tests fit into a pipeline
